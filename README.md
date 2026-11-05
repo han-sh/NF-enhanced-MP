@@ -1,7 +1,8 @@
 # NF-enhanced-MP
 
-**Paper: [Normalizing Flow-Enhanced Message Passing for Multirobot Collaborative Localization](https://arxiv.org/abs/2606.29868v2)**  
-*Accepted for publication in IEEE Transactions on Robotics*
+**Paper: [Normalizing Flow-Enhanced Message Passing for Multirobot Collaborative Localization](https://ieeexplore.ieee.org/document/11775037)**  
+**Preprint: [https://arxiv.org/abs/2606.29868v2](https://arxiv.org/abs/2606.29868v2)**  
+*Published in IEEE Transactions on Robotics*
 
 [![arXiv](https://img.shields.io/badge/arXiv-2606.29868-b31b1b.svg)](https://arxiv.org/abs/2606.29868)
 ![Python](https://img.shields.io/badge/Python-3.13.7-blue)
@@ -362,12 +363,15 @@ https://github.com/user-attachments/assets/f5433d16-7fa6-4996-90a8-1f5f695f37cb
 If this code is useful in your research, please cite:
 
 ```bibtex
-@article{shen2026MPNF,
-  title   = {Normalizing Flow-Enhanced Message Passing for Multirobot Collaborative Localization},
-  author  = {Han Shen, Guanghui Wen, Liangming Chen, and Ming Cao},
-  journal = {IEEE Transactions on Robotics},
-  year    = {2026}
-}
+@ARTICLE{shen2026MPNF,
+  author={Han Shen, Guanghui Wen, Liangming Chen, and Ming Cao},
+  journal={IEEE Transactions on Robotics}, 
+  title={Normalizing Flow-Enhanced Message Passing for Multirobot Collaborative Localization}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-20},
+  doi={10.1109/TRO.2026.3750685}}
 ```
 
 ## License
