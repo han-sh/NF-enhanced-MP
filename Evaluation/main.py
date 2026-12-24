@@ -338,12 +338,12 @@ def main():
             x_prior[k] = x_esti[-1]
             cov_prior[k] = cov_esti[-1]
 
-    # Save output in the format used by the original plotting scripts.
+    # Save outputs.
     np.savez(f'plotdata-MF-{nonlinear_approx_mode}.npz', **plotdata)
 
     print(f"Avg. Time cost: {plotdata['time']/max_iteration/n_robot/Times/(n_state-1)*1000}ms")
 
-    # Compute and display the original summary curves.
+    # Compute and display the summary curves.
     diff = np.zeros((Times, n_state, n_robot, dim_state, 1))
     for times in range(Times):
         for k in range(n_state):
