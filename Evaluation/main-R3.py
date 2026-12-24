@@ -296,12 +296,12 @@ def main():
             x_prior[k] = x_esti[-1]
             cov_prior[k] = cov_esti[-1]
 
-    # Save output in the format used by the original plotting scripts.
+    # Save outputs.
     np.savez(f'plotdata-MF-{nonlinear_approx_mode}-R3.npz', **plotdata)
 
     print(f"Avg. Time cost: {plotdata['time']/max_iteration/n_robot/Times/(n_state-1)*1000}ms")
 
-    # Compute and display the original summary curves.
+    # Compute and display the summary curves.
     diff = np.array(plotdata["x"]) - np.array(plotdata["x_esti"])
     squared_norm = np.linalg.norm(diff.squeeze(-1), axis=3) ** 2
     error_state = squared_norm.mean(axis=(0, 2))
