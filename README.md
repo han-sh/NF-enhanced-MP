@@ -1,7 +1,7 @@
 # NF-enhanced-MP
 
 **Paper: [Normalizing Flow-Enhanced Message Passing for Multirobot Collaborative Localization](https://ieeexplore.ieee.org/document/11775037)**  
-**Preprint: [https://arxiv.org/abs/2606.29868v2](https://arxiv.org/abs/2606.29868v2)**  
+**Preprint: [https://arxiv.org/abs/2606.29868](https://arxiv.org/abs/2606.29868)**  
 *Published in IEEE Transactions on Robotics*
 
 [![arXiv](https://img.shields.io/badge/arXiv-2606.29868-b31b1b.svg)](https://arxiv.org/abs/2606.29868)
@@ -363,14 +363,13 @@ https://github.com/user-attachments/assets/f5433d16-7fa6-4996-90a8-1f5f695f37cb
 If this code is useful in your research, please cite:
 
 ```bibtex
-@ARTICLE{shen2026MPNF,
+@ARTICLE{shenMPNF,
   author={Han Shen, Guanghui Wen, Liangming Chen, and Ming Cao},
   journal={IEEE Transactions on Robotics}, 
   title={Normalizing Flow-Enhanced Message Passing for Multirobot Collaborative Localization}, 
-  year={2026},
-  volume={},
-  number={},
-  pages={1-20},
+  year={2027},
+  volume={43},
+  pages={396-415},
   doi={10.1109/TRO.2026.3750685}}
 ```
 
